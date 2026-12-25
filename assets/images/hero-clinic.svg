@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f7f5"/><stop offset="1" stop-color="#c9e7e4"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfefe"/><stop offset="1" stop-color="#cfe8f0"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1ba8a0"/><stop offset="1" stop-color="#0f6f69"/></linearGradient>
+<linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="600" height="720" fill="url(#w)"/>
+<path d="M130 400V220a170 170 0 0 1 340 0v180z" fill="url(#s)" stroke="#fff" stroke-width="12"/>
+<path d="M300 52v348M132 250h336" stroke="#fff" stroke-width="7"/>
+<rect y="560" width="600" height="160" fill="#b4d8d5"/>
+<rect y="560" width="600" height="6" fill="#9ccac6"/>
+<!-- plant -->
+<g fill="#2c8c7c"><ellipse cx="62" cy="465" rx="17" ry="55" transform="rotate(-28 62 465)"/><ellipse cx="96" cy="450" rx="17" ry="66"/><ellipse cx="128" cy="472" rx="15" ry="50" transform="rotate(30 128 472)"/></g>
+<path d="M62 505h68l-10 75H72z" fill="#fff"/>
+<!-- lamp -->
+<path d="M560 0v70L440 190l-50 30" fill="none" stroke="#0b2545" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330 260 240 430h210l-20-170z" fill="url(#l)" opacity=".6"/>
+<rect x="330" y="205" width="105" height="56" rx="28" fill="#fff" stroke="#0b2545" stroke-width="7" transform="rotate(-14 382 233)"/>
+<!-- chair -->
+<ellipse cx="310" cy="648" rx="190" ry="17" fill="#0b2545" opacity=".12"/>
+<rect x="245" y="535" width="95" height="90" fill="#dbe7ee"/>
+<rect x="190" y="612" width="220" height="32" rx="16" fill="#0b2545"/>
+<path d="M130 355c22-14 48-6 62 20l52 101c8 13 20 20 37 20h158c42-3 68 9 70 27 2 16-14 24-35 23H262c-34 0-57-17-72-48l-73-135c-8-1 -2-1 13-8z" fill="url(#c)"/>
+<rect x="88" y="313" width="92" height="54" rx="24" fill="#14a098" transform="rotate(-24 134 340)"/>
+<path d="M215 545h250" stroke="#0b2545" stroke-width="14" stroke-linecap="round"/>
+<path d="M255 458h105" stroke="#0b2545" stroke-width="13" stroke-linecap="round"/>
+<!-- tray -->
+<path d="M520 420v220M490 645h60" stroke="#0b2545" stroke-width="9" stroke-linecap="round"/>
+<rect x="455" y="408" width="125" height="18" rx="9" fill="#fff"/>
+<rect x="476" y="376" width="24" height="32" rx="6" fill="#c8a96a"/><rect x="510" y="386" width="46" height="22" rx="8" fill="#7fded4"/>
+<g fill="#fff"><path d="M205 120l5 16 16 5-16 5-5 16-5-16-16-5 16-5z"/><path d="M405 310l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></g>
+</svg>
